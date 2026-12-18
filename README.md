@@ -1,3 +1,7 @@
+<!-- omega-reference-overview -->
+> **OmegaShell research reference:** Sign-In with Ethereum authentication reference. This repository preserves upstream documentation and is maintained for evaluation in [OmegaIota](https://github.com/OmegaShell/OmegaIota). It is not a standalone released Omega product. Existing upstream attribution and license terms apply.
+<!-- end omega-reference-overview -->
+
 ![Sign-In with Ethereum logo](https://login.xyz/favicon.png "Sign-In with Ethereum logo")
 
 Sign-In with Ethereum describes how Ethereum accounts authenticate with 
